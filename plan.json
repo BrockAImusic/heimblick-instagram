@@ -442,6 +442,34 @@
    "freigegeben": true
   },
   {
+   "id": "paket-06-tag01",
+   "paket": "paket-06",
+   "tag": 1,
+   "typ": "reel",
+   "datum": "2027-01-04",
+   "zeit": "18:30",
+   "medien": [
+    "https://brockaimusic.github.io/heimblick-instagram/medien/paket-06/tag01.mp4"
+   ],
+   "cover": "https://brockaimusic.github.io/heimblick-instagram/medien/paket-06/tag01_cover.jpg",
+   "caption": "17 Jahre gezahlt und noch nicht mal die Hälfte vom Kredit ist weg.\n\nDas liegt am Anfang: Von der ersten Rate (1.547 €) gehen 1.013 € an Zinsen drauf. Nur 533 € senken deine Schulden.\n\nMit 1 % Sondertilgung im Jahr (hier 3.200 €) bist du nach 21 Jahren und 10 Monaten fertig statt nach 28 Jahren. Das spart 49.669 € Zinsen.\n\nSchau in deinen Kreditvertrag, wie viel du im Jahr extra zahlen darfst. Oft steht das unter „Sondertilgungsrecht“.\n\nMit deinen eigenen Zahlen rechnet das Heimblick aus. Link im Profil.\n\nBeispiel: 320.000 €, 3,8 % Zins, 2 % Tilgung, gleicher Zins über die ganze Laufzeit. Keine Finanzberatung.\n\n#baufinanzierung #hauskredit #sondertilgung #eigenheim #hausbesitzer",
+   "freigegeben": true
+  },
+  {
+   "id": "paket-06-tag02",
+   "paket": "paket-06",
+   "tag": 2,
+   "typ": "reel",
+   "datum": "2027-01-05",
+   "zeit": "18:30",
+   "medien": [
+    "https://brockaimusic.github.io/heimblick-instagram/medien/paket-06/tag02.mp4"
+   ],
+   "cover": "https://brockaimusic.github.io/heimblick-instagram/medien/paket-06/tag02_cover.jpg",
+   "caption": "Heizung, Fenster, Fassade, Dach. Irgendwann ist alles mal dran.\n\nNach der Peterschen Formel kommen bei 142 m² in 30 Jahren rund 160.000 € zusammen. Auf den Monat verteilt sind das 444 €.\n\nWer das Geld breit gestreut anlegt, kommt rechnerisch mit 276 € aus. Angenommen sind 3 % Rendite nach Inflation über 30 Jahre. Garantiert ist das nicht und Kurse können fallen. Was du in den nächsten Jahren brauchst, ist auf dem Tagesgeld besser aufgehoben.\n\nWie hoch deine Rücklage sein sollte, rechnet Heimblick für dein Haus aus. Link im Profil.\n\nSpeicher dir das für den nächsten Handwerkertermin.\n\nBeispielrechnung mit 2.000 € Baukosten je m². Keine Anlageberatung.\n\n#eigenheim #hausbesitzer #hauskauf #sanierung #rücklagen",
+   "freigegeben": true
+  },
+  {
    "id": "paket-01-tag01",
    "paket": "paket-01",
    "tag": 1,
@@ -667,5 +695,5 @@
    "freigegeben": false
   }
  ],
- "stand": "2026-11-02T16:42:28"
+ "stand": "2026-12-26T18:01:25"
 }
