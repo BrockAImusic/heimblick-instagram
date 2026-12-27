@@ -442,11 +442,25 @@
    "freigegeben": true
   },
   {
+   "id": "paket-05-E01",
+   "paket": "paket-05",
+   "tag": 1,
+   "typ": "reel",
+   "datum": "2026-12-28",
+   "zeit": "12:00",
+   "medien": [
+    "https://brockaimusic.github.io/heimblick-instagram/medien/paket-05/E01.mp4"
+   ],
+   "cover": "https://brockaimusic.github.io/heimblick-instagram/medien/paket-05/E01_cover.jpg",
+   "caption": "Handwerkerrechnung noch offen? Bis 31.12. überweisen, dann zählt sie für dieses Jahr.\n\n20 % der Arbeitskosten ziehst du direkt von der Steuer ab, bis 1.200 € im Jahr (§ 35a EStG). Material zählt nicht, Barzahlung auch nicht.\n\nSchick das jemandem, der gerade renoviert hat.\n\nAllgemeine Info, keine Steuerberatung.\n\n#handwerkerbonus #steuertipps #hausbesitzer #eigenheim #renovierung",
+   "freigegeben": true
+  },
+  {
    "id": "paket-06-tag01",
    "paket": "paket-06",
    "tag": 1,
    "typ": "reel",
-   "datum": "2027-01-04",
+   "datum": "2026-12-28",
    "zeit": "18:30",
    "medien": [
     "https://brockaimusic.github.io/heimblick-instagram/medien/paket-06/tag01.mp4"
@@ -456,17 +470,73 @@
    "freigegeben": true
   },
   {
+   "id": "paket-05-E03",
+   "paket": "paket-05",
+   "tag": 2,
+   "typ": "reel",
+   "datum": "2026-12-29",
+   "zeit": "12:00",
+   "medien": [
+    "https://brockaimusic.github.io/heimblick-instagram/medien/paket-05/E03.mp4"
+   ],
+   "cover": "https://brockaimusic.github.io/heimblick-instagram/medien/paket-05/E03_cover.jpg",
+   "caption": "In vielen Kreditverträgen gilt die Sondertilgung pro Kalenderjahr. Was du bis 31.12. nicht nutzt, ist weg.\n\nIm Beispiel (320.000 €, 3,8 %) spart 1 % Sondertilgung im Jahr 49.669 € Zinsen.\n\nWie es bei dir ist, steht im Vertrag. Meist unter „Sondertilgungsrecht“.\n\nBeispielrechnung, keine Finanzberatung.\n\n#sondertilgung #baufinanzierung #hauskredit #eigenheim #zinsen",
+   "freigegeben": true
+  },
+  {
    "id": "paket-06-tag02",
    "paket": "paket-06",
    "tag": 2,
    "typ": "reel",
-   "datum": "2027-01-05",
+   "datum": "2026-12-29",
    "zeit": "18:30",
    "medien": [
     "https://brockaimusic.github.io/heimblick-instagram/medien/paket-06/tag02.mp4"
    ],
    "cover": "https://brockaimusic.github.io/heimblick-instagram/medien/paket-06/tag02_cover.jpg",
    "caption": "Heizung, Fenster, Fassade, Dach. Irgendwann ist alles mal dran.\n\nNach der Peterschen Formel kommen bei 142 m² in 30 Jahren rund 160.000 € zusammen. Auf den Monat verteilt sind das 444 €.\n\nWer das Geld breit gestreut anlegt, kommt rechnerisch mit 276 € aus. Angenommen sind 3 % Rendite nach Inflation über 30 Jahre. Garantiert ist das nicht und Kurse können fallen. Was du in den nächsten Jahren brauchst, ist auf dem Tagesgeld besser aufgehoben.\n\nWie hoch deine Rücklage sein sollte, rechnet Heimblick für dein Haus aus. Link im Profil.\n\nSpeicher dir das für den nächsten Handwerkertermin.\n\nBeispielrechnung mit 2.000 € Baukosten je m². Keine Anlageberatung.\n\n#eigenheim #hausbesitzer #hauskauf #sanierung #rücklagen",
+   "freigegeben": true
+  },
+  {
+   "id": "paket-05-E04",
+   "paket": "paket-05",
+   "tag": 3,
+   "typ": "reel",
+   "datum": "2026-12-30",
+   "zeit": "18:30",
+   "medien": [
+    "https://brockaimusic.github.io/heimblick-instagram/medien/paket-05/E04.mp4"
+   ],
+   "cover": "https://brockaimusic.github.io/heimblick-instagram/medien/paket-05/E04_cover.jpg",
+   "caption": "Die Rate ist nur ein Teil.\n\nIm Beispielhaus sind es 1.547 € Rate. Mit Strom, Heizung, Grundsteuer und Versicherungen gehen jeden Monat 2.167 € vom Konto.\n\nWer kauft, sollte mit der zweiten Zahl planen.\n\nBeispielrechnung, keine Finanzberatung.\n\n#hauskauf #eigenheim #baufinanzierung #hausbesitzer #nebenkosten",
+   "freigegeben": true
+  },
+  {
+   "id": "paket-05-E02",
+   "paket": "paket-05",
+   "tag": 4,
+   "typ": "reel",
+   "datum": "2026-12-31",
+   "zeit": "12:00",
+   "medien": [
+    "https://brockaimusic.github.io/heimblick-instagram/medien/paket-05/E02.mp4"
+   ],
+   "cover": "https://brockaimusic.github.io/heimblick-instagram/medien/paket-05/E02_cover.jpg",
+   "caption": "„Miete ist rausgeworfenes Geld.“ Kennt jeder.\n\nBei 320.000 € Kredit mit 3,8 % Zins und 2 % Tilgung zahlst du über die Laufzeit 200.850 € Zinsen. Die siehst du auch nie wieder.\n\nKaufen kann sich trotzdem lohnen. Man sollte nur beide Seiten ehrlich rechnen.\n\nBeispielrechnung, keine Finanzberatung.\n\n#kaufenodermieten #eigenheim #hauskauf #baufinanzierung #zinsen",
+   "freigegeben": true
+  },
+  {
+   "id": "paket-05-E07",
+   "paket": "paket-05",
+   "tag": 5,
+   "typ": "reel",
+   "datum": "2027-01-01",
+   "zeit": "18:30",
+   "medien": [
+    "https://brockaimusic.github.io/heimblick-instagram/medien/paket-05/E07.mp4"
+   ],
+   "cover": "https://brockaimusic.github.io/heimblick-instagram/medien/paket-05/E07_cover.jpg",
+   "caption": "2017 mit 10 Jahren Zinsbindung finanziert? Dann ist 2027 Anschluss dran.\n\nBeispiel: 320.000 € zu 1,5 %, Rate 933 €. Nach 10 Jahren sind noch 250.997 € offen. Bei 3,8 % wären es 1.213 € im Monat.\n\nDie Bank muss sich spätestens 3 Monate vor Ablauf melden (§ 493 BGB). Vergleichen kannst du schon viel früher.\n\nBeispielrechnung, keine Finanzberatung.\n\n#anschlussfinanzierung #zinsbindung #baufinanzierung #eigenheim #hauskredit",
    "freigegeben": true
   },
   {
@@ -695,5 +765,5 @@
    "freigegeben": false
   }
  ],
- "stand": "2026-12-26T18:01:25"
+ "stand": "2026-12-27T23:52:06"
 }
