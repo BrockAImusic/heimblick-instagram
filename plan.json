@@ -470,6 +470,20 @@
    "freigegeben": true
   },
   {
+   "id": "paket-08-tag01",
+   "paket": "paket-08",
+   "tag": 1,
+   "typ": "reel",
+   "datum": "2026-12-30",
+   "zeit": "18:30",
+   "medien": [
+    "https://brockaimusic.github.io/heimblick-instagram/medien/paket-08/tag01.mp4"
+   ],
+   "cover": "https://brockaimusic.github.io/heimblick-instagram/medien/paket-08/tag01_cover.jpg",
+   "caption": "Ein Haus, einmal zum Mitnehmen bitte.\n\nBei 320.000 € Kredit kommen im Beispiel 200.850 € Zinsen dazu. Mit 50 € mehr im Monat wären es 12.351 € weniger.\n\nGerechnet mit 3,8 % Zins und 2 % Tilgung, der Zins bleibt über die ganze Laufzeit gleich. Keine Beratung.\n\nHeimblick rechnet das für dein Haus aus. Link im Profil.\n\n#hausbau #eigenheim #baufinanzierung #hauskredit #immobilien",
+   "freigegeben": true
+  },
+  {
    "id": "paket-05-E01",
    "paket": "paket-05",
    "tag": 1,
@@ -765,5 +779,5 @@
    "freigegeben": false
   }
  ],
- "stand": "2026-12-28T00:08:56"
+ "stand": "2026-12-28T01:32:06"
 }
