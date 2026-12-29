@@ -470,18 +470,32 @@
    "freigegeben": true
   },
   {
+   "id": "paket-09-h1",
+   "paket": "paket-09",
+   "tag": 1,
+   "typ": "reel",
+   "datum": "2026-12-30",
+   "zeit": "18:30",
+   "medien": [
+    "https://brockaimusic.github.io/heimblick-instagram/medien/paket-09/h1.mp4"
+   ],
+   "cover": "https://brockaimusic.github.io/heimblick-instagram/medien/paket-09/h1_cover.jpg",
+   "caption": "Anfang 2021 lag der Bauzins bei rund 1 %, heute sind es rund 4 %. Mit 1.500 € im Monat waren damals 600.000 € Kredit drin, heute sind es 300.000 €.\n\nDarum rechne von der Rate her: Was kannst du jeden Monat zahlen, ohne dass es eng wird? Daraus ergibt sich, wie teuer das Haus sein darf.\n\nHättest du 2021 gekauft, wenn du das gewusst hättest?\n\nBeispielrechnung mit 2 % Tilgung zu Beginn, ohne Kaufnebenkosten. Zinsen gerundet, Quelle: Deutsche Bundesbank. Keine Finanzberatung.\n\n#hauskauf #baufinanzierung #bauzinsen #eigenheim",
+   "freigegeben": true
+  },
+  {
    "id": "paket-08-tag01",
    "paket": "paket-08",
    "tag": 1,
    "typ": "reel",
-   "datum": "2026-12-30",
+   "datum": null,
    "zeit": "18:30",
    "medien": [
     "https://brockaimusic.github.io/heimblick-instagram/medien/paket-08/tag01.mp4"
    ],
    "cover": "https://brockaimusic.github.io/heimblick-instagram/medien/paket-08/tag01_cover.jpg",
    "caption": "Ein Haus, einmal zum Mitnehmen bitte.\n\nBei 320.000 € Kredit kommen im Beispiel 200.850 € Zinsen dazu. Mit 50 € mehr im Monat wären es 12.351 € weniger.\n\nGerechnet mit 3,8 % Zins und 2 % Tilgung, der Zins bleibt über die ganze Laufzeit gleich. Keine Beratung.\n\nHeimblick rechnet das für dein Haus aus. Link im Profil.\n\n#hausbau #eigenheim #baufinanzierung #hauskredit #immobilien",
-   "freigegeben": true
+   "freigegeben": false
   },
   {
    "id": "paket-05-E01",
@@ -779,5 +793,5 @@
    "freigegeben": false
   }
  ],
- "stand": "2026-12-28T01:32:06"
+ "stand": "2026-12-29T01:59:59"
 }
